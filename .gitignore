@@ -1,0 +1,10 @@
+venv/
+venv312/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+models/distilbert_category/
+models/checkpoints/
+.pytest_cache/
