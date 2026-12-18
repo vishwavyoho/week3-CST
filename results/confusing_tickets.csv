@@ -1,0 +1,11 @@
+Text,Label Type,Actual,Predicted,Confidence,Incorrect,Possible Reason
+my login is not working while using the mobile application. this is extremely urgent.,category,Account,Account,0.2940678065269403,False,Correct prediction but relatively low model confidence.
+my login is not working while using the desktop website. there is no immediate urgency.,category,Account,Account,0.2944345878529917,False,Correct prediction but relatively low model confidence.
+i need my money back while using the mobile application. there is no immediate urgency.,category,Refund,Refund,0.29473529725024095,False,Correct prediction but relatively low model confidence.
+my account is locked while using the desktop website. please respond as soon as possible.,category,Account,Account,0.2981292721638657,False,Correct prediction but relatively low model confidence.
+my login is not working while using the mobile application. please resolve this immediately.,category,Account,Account,0.30371486983829893,False,Correct prediction but relatively low model confidence.
+the download is not working while using the desktop website. please respond as soon as possible.,category,Technical,Technical,0.305916772776072,False,Correct prediction but relatively low model confidence.
+my login is not working while using the mobile application. i can wait for assistance.,category,Account,Account,0.306770129743794,False,Correct prediction but relatively low model confidence.
+my invoice is incorrect while using the desktop website. i can wait for assistance.,category,Billing,Billing,0.3078335946005102,False,Correct prediction but relatively low model confidence.
+i was charged twice while using the desktop website. please respond as soon as possible.,category,Billing,Billing,0.3106991547384184,False,Correct prediction but relatively low model confidence.
+the application keeps crashing while using the mobile application. please respond as soon as possible.,category,Technical,Technical,0.3118674058619205,False,Correct prediction but relatively low model confidence.

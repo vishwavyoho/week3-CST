@@ -1,0 +1,5 @@
+Model,Dataset,Accuracy,Macro F1,Training Time (s),Inference Time (ms)
+TF-IDF + Logistic Regression,Validation,1.0,1.0,49.19875919999322,3.0229911111140004
+DistilBERT,Validation,1.0,1.0,451.2686279999907,531.9502133332815
+TF-IDF + Logistic Regression,Test,1.0,1.0,49.19875919999322,2.8872922224561783
+DistilBERT,Test,1.0,1.0,451.2686279999907,528.0572811109272
